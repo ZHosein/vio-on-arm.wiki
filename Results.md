@@ -1,3 +1,8 @@
+
+| ![image](https://github.com/user-attachments/assets/cc4ba362-caf9-4385-8212-6f2eaa41f5ed) |
+|:--:|
+| near-zero values in Jacobian (before visual odometry was implemented) |
+
 ### Attempted adding priors to all landmarks
 
 _(frames 45 to 266 of roomMap dataset)_
